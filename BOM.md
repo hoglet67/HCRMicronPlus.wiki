@@ -6,21 +6,21 @@ Most of the parts I needed to order came from CPC. For these parts I have provid
 
 | Part Description | Quantity |  Part Ref | Notes |
 | ---------------- | -------- | --------- | ----- |
-| 0R33 0.5W   | 1 | R20 | [ebay](https://www.ebay.co.uk/itm/224352065235?var=523138444474) Non-inductive (e.g. carbon film) 10mm pitch |
-| 100R 0.25W  | 1 | R16 | |
-| 180R 0.25W  | 1 | R21 | |
-| 220R 0.25W  | 2 | R6,R13 | |
-| 330R 0.25W  | 1 | R17 | |
-| 470R 0.25W  | 2 | R7,R14 | |
-|  1K0 0.25W  | 4 | R5,R8-9,R18 | |
-|  2K2 0.25W  | 5 | R1-3,R15,R23|  |
-|  3K3 0.25W  | 1 | R10 | |
-|  3K3 1W     | 2 | R4,R24 | [CPC](https://cpc.farnell.com/unbranded/mor01sj0332a10/resistor-1w-5-3k3/dp/RE04268) 12.5mm pitch |
-|  3K9 0.25W  | 1 | R12 | |
-|  18K 0.25W  | 1 | R11 | |
-|  47K 0.25W  | 1 | R22 | |
-|  BOURNS 3296W-1-102LF 1K0 Trimmer | 2 | RV1,RV3 | [CPC](https://cpc.farnell.com/bourns/3296w-1-102lf/trimmer-25-turn-1k/dp/RE06693) |
-|  BOURNS 3296W-1-502LF 5K0 Trimmer | 1 | RV2 | [CPC](https://cpc.farnell.com/bourns/3296w-1-502lf/trimmer-25-turn-5k/dp/RE06692) |
+| 0R33 0.5W Carbon Film (Non Inductive) | 1 | R20 | [ebay](https://www.ebay.co.uk/itm/224352065235?var=523138444474) Non-inductive (e.g. carbon film) 10mm pitch |
+| 100R 0.25W Metal Film | 1 | R16 | |
+| 180R 0.25W Metal Film | 1 | R21 | |
+| 220R 0.25W Metal Film | 2 | R6,R13 | |
+| 330R 0.25W Metal Film | 1 | R17 | |
+| 470R 0.25W Metal Film | 2 | R7,R14 | |
+|  1K0 0.25W Metal Film | 4 | R5,R8-9,R18 | |
+|  2K2 0.25W Metal Film | 5 | R1-3,R15,R23|  |
+|  3K3 0.25W Metal Film | 1 | R10 | |
+|  3K3 1W Metal Oxide| 2 | R4,R24 | [CPC](https://cpc.farnell.com/unbranded/mor01sj0332a10/resistor-1w-5-3k3/dp/RE04268) 12.5mm pitch |
+|  3K9 0.25W Metal Film | 1 | R12 | |
+|  18K 0.25W Metal Film | 1 | R11 | |
+|  47K 0.25W Metal Film | 1 | R22 | |
+|  BOURNS 3296W-1-102LF 1K0 Vertial Trimmer | 2 | RV1,RV3 | [CPC](https://cpc.farnell.com/bourns/3296w-1-102lf/trimmer-25-turn-1k/dp/RE06693) |
+|  BOURNS 3296W-1-502LF 5K0 Vertial Trimmer | 1 | RV2 | [CPC](https://cpc.farnell.com/bourns/3296w-1-502lf/trimmer-25-turn-5k/dp/RE06692) |
 
 Note:
    1. R19 (4K7) should not be fitted.

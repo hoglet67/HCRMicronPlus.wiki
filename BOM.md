@@ -34,7 +34,7 @@ Note:
 | 330n 50V Ceramic | 1 | C1 | [CPC](https://cpc.farnell.com/multicomp/mc0805b334k500a5-08mm/cap-0-33-f-50v-10-x7r/dp/CA08725) 5mm hole pitch |
 | 4u7 35V Tantalum | 1 | C16 | [CPC](https://cpc.farnell.com/multicomp/mccb1v475m2ccb/capacitor-tant-4-7uf-35v/dp/CA05699) 5mm hole pitch |
 | 10u 35V Tantalum | 1 | C8 | [CPC](https://cpc.farnell.com/multicomp/mccb1v106m2dcb/capacitor-tant-10uf-35v/dp/CA05700) 5mm hole pitch |
-| 100u 50V Radial Electrolytic | 2 | C11,C14 | [CPC](https://cpc.farnell.com/panasonic/eeufm1h101/capacitor-radial-100uf-50v/dp/CA07423)5mm hole pitch |
+| 100u 50V Radial Electrolytic | 2 | C11,C14 | [CPC](https://cpc.farnell.com/panasonic/eeufm1h101/capacitor-radial-100uf-50v/dp/CA07423) 5mm hole pitch |
 | 100u 16V Radial Electrolytic | 1 | C9 | 2.5mm hole pitch|
 | 220u 16V Radial Electrolytic | 1 | C2 | 2.5mm hole pitch |
 

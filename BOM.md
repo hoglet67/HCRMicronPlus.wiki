@@ -100,6 +100,7 @@ Notes:
    2. If you are planning to install the board in an enclosure, then socketing the ZIF to raise it up is recommended. Unfortunately I haven't been able to locate a suitable socket that is affordable.
 
 ## Cables
+
 | Part Description | Quantity |  Part Ref | Notes |
 | ---------------- | -------- | --------- | ----- |
 | 34-way F-F IDC Cable | 1 | | or parts to make one |
@@ -109,7 +110,9 @@ Notes:
 | Part Description | Quantity |  Part Ref | Notes |
 | ---------------- | -------- | --------- | ----- |
 | MT2-C93401 Relay |  3 |  RL1-3 | [CPC](https://cpc.farnell.com/te-connectivity/mt2-c93401/relay-pcb-dpco-5v-dc-hi-sens/dp/SW04930) |
-| PRO ELEC PELL0032 Power Supply (9V 3A) | 1 | | [CPC](https://cpc.farnell.com/pro-elec/pell0032/9v-3a-uk-plug-2-1mm/dp/PW04607) | 
+| PRO ELEC PELL0032 Power Supply | 1 | | [CPC](https://cpc.farnell.com/pro-elec/pell0032/9v-3a-uk-plug-2-1mm/dp/PW04607)  (1)| 
 | M3 x 30mm PCB standoffs | 4 | | Heatsink protrudes by 25mm |
 | M3 x 6mm machine screw | 4 | | |
 
+Note:
+   1. Power requirements are 9V 2A DC tip positive

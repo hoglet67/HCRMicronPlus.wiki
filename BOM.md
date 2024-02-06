@@ -19,8 +19,8 @@ Most of the parts I needed to order came from CPC. For these parts I have provid
 |  3K9 0.25W Metal Film | 1 | R12 | |
 |  18K 0.25W Metal Film | 1 | R11 | |
 |  47K 0.25W Metal Film | 1 | R22 | |
-|  BOURNS 3296W-1-102LF 1K0 Vertial Trimmer | 2 | RV1,RV3 | [CPC](https://cpc.farnell.com/bourns/3296w-1-102lf/trimmer-25-turn-1k/dp/RE06693) |
-|  BOURNS 3296W-1-502LF 5K0 Vertial Trimmer | 1 | RV2 | [CPC](https://cpc.farnell.com/bourns/3296w-1-502lf/trimmer-25-turn-5k/dp/RE06692) |
+|  BOURNS 3296W-1-102LF 1K0 Vertical Trimmer | 2 | RV1,RV3 | [CPC](https://cpc.farnell.com/bourns/3296w-1-102lf/trimmer-25-turn-1k/dp/RE06693) |
+|  BOURNS 3296W-1-502LF 5K0 Vertical Trimmer | 1 | RV2 | [CPC](https://cpc.farnell.com/bourns/3296w-1-502lf/trimmer-25-turn-5k/dp/RE06692) |
 
 Note:
    1. R19 (4K7) should not be fitted.

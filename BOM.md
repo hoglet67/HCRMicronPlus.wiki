@@ -81,17 +81,17 @@ Notes:
 
 | Part Description | Quantity |  Part Ref | Notes |
 | ---------------- | -------- | --------- | ----- |
-| 8-pin DIP socket | 1 | | |
-| 14-pin DIP socket | 5 | | |
-| 16-pin DIP socket | 1 | | |
-| 20-pin DIP socket | 5 | | |
-| 28-pin DIP socket | 2 | | |
-| 40-pin DIP socket | 2 | | |
+| 8-pin 0.3" IC socket | 1 | | |
+| 14-pin 0.3" IC socket | 5 | | |
+| 16-pin 0.3" IC socket | 1 | | |
+| 20-pin 0.3" IC socket | 5 | | |
+| 28-pin 0.6" IC socket | 2 | | |
+| 28-pin 0.6" ZIF socket | 1 | U17 | [ebay](https://www.ebay.co.uk/itm/333140104921)  (1) (2) |
+| 40-pin 0.6" IC socket | 2 | | |
 | 2x17 pin 0.1" male header | 1 | J1 | Either header strip or a box header |
 | Cliff DC10A power jack | 1 | J2 | [CPC](https://cpc.farnell.com/cliff-electronic-components/fc68148/dc-power-socket-pcb-mount-dc-10a/dp/CN01545) |
 | MULTICOMP PRO MC33263 TO220 Heatsink (Solder Mount) | 1 | HS1 | [CPC](https://cpc.farnell.com/multicomp/mc33263/heatsink-to220-14-c-w/dp/SC15488) |
 | BOYD PF720 T0220 Heatsink (Clip On) | 2 | HS2-3 | [CPC](https://cpc.farnell.com/aavid-thermalloy/pf720/heat-sink-to-220-28-c-w/dp/SC10793) |
-| 28-pin 0.6" ZIF Socket | 1 | U17 | [ebay](https://www.ebay.co.uk/itm/333140104921)  (1) (2) |
 
 Notes:
    1. The ebay link is to a fake Textool socket, but the quality seams reasonable.

@@ -1,5 +1,7 @@
 # Bill Of Materials
 
+Most of the parts I needed to order came from CPC. For these parts I have provided links.
+
 ## Resistors
 
 | Part Description | Quantity |  Part Ref | Notes |
@@ -13,25 +15,26 @@
 |  1K0 0.25w  | 4 | R5,R8-9,R18 | |
 |  2K2 0.25W  | 5 | R1-3,R15,R23|  |
 |  3K3 0.25W  | 1 | R10 | |
-|  3K3 1W     | 2 | R3,R24 | [CPC](https://cpc.farnell.com/unbranded/mor01sj0332a10/resistor-1w-5-3k3/dp/RE04268) 12.5mm pitch |
+|  3K3 1W     | 2 | R4,R24 | [CPC](https://cpc.farnell.com/unbranded/mor01sj0332a10/resistor-1w-5-3k3/dp/RE04268) 12.5mm pitch |
 |  3K9 0.25W  | 1 | R12 | |
 |  18K 0.25W  | 1 | R11 | |
 |  47K 0.25W  | 1 | R22 | |
 |  BOURNS 3296W-1-102LF 1K0 Trimmer | 2 | RV1,3 | [CPC](https://cpc.farnell.com/bourns/3296w-1-102lf/trimmer-25-turn-1k/dp/RE06693) |
 |  BOURNS 3296W-1-502LF 5K0 Trimmer | 1 | RV2 | [CPC](https://cpc.farnell.com/bourns/3296w-1-502lf/trimmer-25-turn-5k/dp/RE06692) |
 
+Note: R19 (4K7) should not be fitted.
 
 ## Capacitors
 
 | Part Description | Quantity |  Part Ref | Notes |
 | ---------------- | -------- | --------- | ----- |
 | 390p 50V ceramic | 1 | C13 | [CPC](https://cpc.farnell.com/vishay/d391k20y5ph63j5r/capacitor-disc-100v-390pf/dp/CA07962) 5mm pitch |
-| 100n 50V ceramic | | C3-7,C10,C12,C15,C17 | 5mm pitch |
+| 100n 50V ceramic | 9 | C3-7,C10,C12,C15,C17 | 5mm pitch |
 | 330n 50V ceramic | 1 | C1 | [CPC](https://cpc.farnell.com/multicomp/mc0805b334k500a5-08mm/cap-0-33-f-50v-10-x7r/dp/CA08725) 5mm pitch |
 | 4u7 35V Tantalum | 1 | C16 | [CPC](https://cpc.farnell.com/multicomp/mccb1v475m2ccb/capacitor-tant-4-7uf-35v/dp/CA05699) |
 | 10u 35V Tantalum | 1 | C8 | [CPC](https://cpc.farnell.com/multicomp/mccb1v106m2dcb/capacitor-tant-10uf-35v/dp/CA05700) |
-| 100u 50V | | C9,C11,C14 | [CPC](https://cpc.farnell.com/panasonic/eeufm1h101/capacitor-radial-100uf-50v/dp/CA07423)|
-| 220u 16V | | C2 | |
+| 100u 50V | 3 | C9,C11,C14 | [CPC](https://cpc.farnell.com/panasonic/eeufm1h101/capacitor-radial-100uf-50v/dp/CA07423)|
+| 220u 16V | 1 | C2 | |
 
 ## Inductors
 
@@ -43,15 +46,15 @@
 
 | Part Description | Quantity |  Part Ref | Notes |
 | ---------------- | -------- | --------- | ----- |
-| 74LS00 | 1 | U10 | |
-| 74LS02 | 1 | U14 | |
-| 74LS04 | 1 | U8 | |
-| 7406 | 1 | U11 
-| 74LS08 | 1 | U9 | |
-| 74LS138 | 1 | U15 | |
-| 74LS244 | 2 | U4,5 | |
-| 74LS245 | 2 | U3 | |
-| 74LS374 | 2 | U6,7 | | 
+| 74LS00 | 1 | U10 | (3) |
+| 74LS02 | 1 | U14 | (3) |
+| 74LS04 | 1 | U8 | (3) |
+| 7406 | 1 | U11 | |
+| 74LS08 | 1 | U9 | (3) |
+| 74LS138 | 1 | U15 | (3) |
+| 74LS244 | 2 | U4,5 | (3) |
+| 74LS245 | 2 | U3 | (3) |
+| 74LS374 | 2 | U6,7 | (3) | 
 | EF68A21P | 2 | U1,2 | (1) [ebay](https://www.ebay.co.uk/itm/266436720331) |
 | HM6464LP | 2 | U12,13 | (2) |
 | MC34063AP | 1 | U16 | [CPC](https://cpc.farnell.com/stmicroelectronics/mc34063abn/ic-dc-dc-controller-34063-dip8/dp/SC10347) |
@@ -69,7 +72,8 @@
 
 Notes:
    1. Any 6821 PIA rated 1MHz or faster should work, for example: MC6821P, MC68A21P, MC68B21P, EF6821P, EF68A21, EF68B21P.
-   1. It's also possible to use a single 32Kx8 SRAM fitted in either U12 or U13
+   1. It should be possible to use a single 32Kx8 SRAM fitted in either U12 or U13, but this has not been tested.
+   1. It should be possible to use 74HCT parts rather than 74LS parts, but this has not been tested.
 
 ## Sockets / Connectors
 
@@ -85,7 +89,11 @@ Notes:
 | Cliff DC10A power jack | 1 | J2 | [CPC](https://cpc.farnell.com/cliff-electronic-components/fc68148/dc-power-socket-pcb-mount-dc-10a/dp/CN01545) |
 | MULTICOMP PRO MC33263 TO220 Heatsink (Solder Mount) | 1 | HS1 | [CPC](https://cpc.farnell.com/multicomp/mc33263/heatsink-to220-14-c-w/dp/SC15488) |
 | BOYD PF720 T0220 Heatsink (Clip On) | 2 | HS2-3 | [CPC](https://cpc.farnell.com/aavid-thermalloy/pf720/heat-sink-to-220-28-c-w/dp/SC10793) |
-| 28-pin 0.6" ZIF Socket | 1 | U17 | [ebay](https://www.ebay.co.uk/itm/333140104921) |
+| 28-pin 0.6" ZIF Socket | 1 | U17 | [ebay](https://www.ebay.co.uk/itm/333140104921)  (1) (2) |
+
+Notes:
+   1. The ebay link is to a fake Textool socket, but the quality seams reasonable.
+   2. If you are planning to install the board in an enclosure, then socketing the ZIF to raise it up is recommended. Unfortunately I haven't been able to locate a suitable socket that is affordable.
 
 ## Miscellaneous
 

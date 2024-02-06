@@ -7,12 +7,12 @@ Most of the parts I needed to order came from CPC. For these parts I have provid
 | Part Description | Quantity |  Part Ref | Notes |
 | ---------------- | -------- | --------- | ----- |
 | 0R33 0.5W   | 1 | R20 | [ebay](https://www.ebay.co.uk/itm/224352065235?var=523138444474) Non-inductive (e.g. carbon film) 10mm pitch |
-| 100R 0.25w  | 1 | R16 | |
-| 180R 0.25w  | 1 | R21 | |
-| 220R 0.25w  | 2 | R6,R13 | |
-| 330R 0.25w  | 1 | R17 | |
-| 470R 0.25w  | 2 | R7,R14 | |
-|  1K0 0.25w  | 4 | R5,R8-9,R18 | |
+| 100R 0.25W  | 1 | R16 | |
+| 180R 0.25W  | 1 | R21 | |
+| 220R 0.25W  | 2 | R6,R13 | |
+| 330R 0.25W  | 1 | R17 | |
+| 470R 0.25W  | 2 | R7,R14 | |
+|  1K0 0.25W  | 4 | R5,R8-9,R18 | |
 |  2K2 0.25W  | 5 | R1-3,R15,R23|  |
 |  3K3 0.25W  | 1 | R10 | |
 |  3K3 1W     | 2 | R4,R24 | [CPC](https://cpc.farnell.com/unbranded/mor01sj0332a10/resistor-1w-5-3k3/dp/RE04268) 12.5mm pitch |
@@ -22,19 +22,20 @@ Most of the parts I needed to order came from CPC. For these parts I have provid
 |  BOURNS 3296W-1-102LF 1K0 Trimmer | 2 | RV1,3 | [CPC](https://cpc.farnell.com/bourns/3296w-1-102lf/trimmer-25-turn-1k/dp/RE06693) |
 |  BOURNS 3296W-1-502LF 5K0 Trimmer | 1 | RV2 | [CPC](https://cpc.farnell.com/bourns/3296w-1-502lf/trimmer-25-turn-5k/dp/RE06692) |
 
-Note: R19 (4K7) should not be fitted.
+Note:
+   1. R19 (4K7) should not be fitted.
 
 ## Capacitors
 
 | Part Description | Quantity |  Part Ref | Notes |
 | ---------------- | -------- | --------- | ----- |
-| 390p 50V ceramic | 1 | C13 | [CPC](https://cpc.farnell.com/vishay/d391k20y5ph63j5r/capacitor-disc-100v-390pf/dp/CA07962) 5mm pitch |
-| 100n 50V ceramic | 9 | C3-7,C10,C12,C15,C17 | 5mm pitch |
-| 330n 50V ceramic | 1 | C1 | [CPC](https://cpc.farnell.com/multicomp/mc0805b334k500a5-08mm/cap-0-33-f-50v-10-x7r/dp/CA08725) 5mm pitch |
+| 390p 50V Ceramic | 1 | C13 | [CPC](https://cpc.farnell.com/vishay/d391k20y5ph63j5r/capacitor-disc-100v-390pf/dp/CA07962) 5mm pitch |
+| 100n 50V Ceramic | 9 | C3-7,C10,C12,C15,C17 | 5mm pitch |
+| 330n 50V Ceramic | 1 | C1 | [CPC](https://cpc.farnell.com/multicomp/mc0805b334k500a5-08mm/cap-0-33-f-50v-10-x7r/dp/CA08725) 5mm pitch |
 | 4u7 35V Tantalum | 1 | C16 | [CPC](https://cpc.farnell.com/multicomp/mccb1v475m2ccb/capacitor-tant-4-7uf-35v/dp/CA05699) |
 | 10u 35V Tantalum | 1 | C8 | [CPC](https://cpc.farnell.com/multicomp/mccb1v106m2dcb/capacitor-tant-10uf-35v/dp/CA05700) |
-| 100u 50V | 3 | C9,C11,C14 | [CPC](https://cpc.farnell.com/panasonic/eeufm1h101/capacitor-radial-100uf-50v/dp/CA07423)|
-| 220u 16V | 1 | C2 | |
+| 100u 50V Radial Electrolytic | 3 | C9,C11,C14 | [CPC](https://cpc.farnell.com/panasonic/eeufm1h101/capacitor-radial-100uf-50v/dp/CA07423)|
+| 220u 16V Radial Electrolytic | 1 | C2 | |
 
 ## Inductors
 

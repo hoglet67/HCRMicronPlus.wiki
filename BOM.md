@@ -94,7 +94,7 @@ Notes:
 | BOYD PF720 TO220 Heatsink | 2 | HS2-3 | [CPC](https://cpc.farnell.com/aavid-thermalloy/pf720/heat-sink-to-220-28-c-w/dp/SC10793) |
 
 Notes:
-   1. The ebay link is to a fake Textool socket, but the quality seams reasonable.
+   1. The ebay link is to a "fake" TEXTODL socket, but the quality seams reasonable.
    2. If you are planning to install the board in an enclosure, then socketing the ZIF to raise it up is recommended. Unfortunately I haven't been able to locate a suitable socket that is affordable.
 
 ## Cables

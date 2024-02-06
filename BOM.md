@@ -61,8 +61,8 @@ Note:
 | MC34063AP | 1 | U16 | [CPC](https://cpc.farnell.com/stmicroelectronics/mc34063abn/ic-dc-dc-controller-34063-dip8/dp/SC10347) |
 | LM317T | 2 | U19,U20 | [CPC](https://cpc.farnell.com/stmicroelectronics/lm317t/v-reg-adj-1-2-37v-to-220-3-317/dp/SC08260) |
 | LM7805 | 1 | U18 | |
-| 2N2905A | 2 | Q1,2 | [CPC](https://cpc.farnell.com/unbranded/2n2905a/transistor-pnp-to-39/dp/SC06713) |
-| 2N3904 | 2 | Q3,4 | [CPC](https://cpc.farnell.com/on-semiconductor/2n3904/transistor-npn-to-92/dp/SC10960) |
+| 2N2905A | 2 | Q1,Q2 | [CPC](https://cpc.farnell.com/unbranded/2n2905a/transistor-pnp-to-39/dp/SC06713) |
+| 2N3904 | 2 | Q3,Q4 | [CPC](https://cpc.farnell.com/on-semiconductor/2n3904/transistor-npn-to-92/dp/SC10960) |
 | 1N4148| 3 | D1-3 | |
 | 1N5819 | 1 | D4 | [CPC](https://cpc.farnell.com/stmicroelectronics/1n5819/diode-schottky-1a-40v/dp/SC07409)|
 | BZX79-C2V7 Zener | 1 | ZD4 | [CPC](https://cpc.farnell.com/nxp/bzx79-c2v7/diode-zener-500mw-2-7v/dp/SC05689) |

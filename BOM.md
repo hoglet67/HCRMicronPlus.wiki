@@ -53,11 +53,11 @@ Note:
 | 7406 | 1 | U11 | (4) |
 | 74LS08 | 1 | U9 | (3) |
 | 74LS138 | 1 | U15 | (3) |
-| 74LS244 | 2 | U4,5 | (3) |
+| 74LS244 | 2 | U4,U5 | (3) |
 | 74LS245 | 2 | U3 | (3) |
-| 74LS374 | 2 | U6,7 | (3) | 
-| EF68A21P | 2 | U1,2 | (1) [ebay](https://www.ebay.co.uk/itm/266436720331) |
-| HM6264LP | 2 | U12,13 | (2) |
+| 74LS374 | 2 | U6,U7 | (3) | 
+| EF68A21P | 2 | U1,U2 | (1) [ebay](https://www.ebay.co.uk/itm/266436720331) |
+| HM6264LP | 2 | U12,U13 | (2) |
 | MC34063AP | 1 | U16 | [CPC](https://cpc.farnell.com/stmicroelectronics/mc34063abn/ic-dc-dc-controller-34063-dip8/dp/SC10347) |
 | LM317T | 2 | U19,U20 | [CPC](https://cpc.farnell.com/stmicroelectronics/lm317t/v-reg-adj-1-2-37v-to-220-3-317/dp/SC08260) |
 | LM7805 | 1 | U18 | |
@@ -66,7 +66,7 @@ Note:
 | 1N4148| 3 | D1-3 | |
 | 1N5819 | 1 | D4 | [CPC](https://cpc.farnell.com/stmicroelectronics/1n5819/diode-schottky-1a-40v/dp/SC07409)|
 | BZX79-C2V7 Zener | 1 | ZD4 | [CPC](https://cpc.farnell.com/nxp/bzx79-c2v7/diode-zener-500mw-2-7v/dp/SC05689) |
-| BZX79-C3V6 Zener | 2 | ZD2,3 | [CPC](https://cpc.farnell.com/nxp/bzx79-c3v6/diode-zener-500mw-3-6v/dp/SC05692) |
+| BZX79-C3V6 Zener | 2 | ZD2,ZD3 | [CPC](https://cpc.farnell.com/nxp/bzx79-c3v6/diode-zener-500mw-3-6v/dp/SC05692) |
 | BZX79-C4v7 Zener | 1 | ZD1 | [CPC](https://cpc.farnell.com/nxp/bzx79-c4v7/diode-zener-500mw-4-7v/dp/SC05695) |
 | 3mm Red LED | 1 | LED1 | |
 | 3mm Green LED | 1 | LED2 | |

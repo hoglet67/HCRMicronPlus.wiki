@@ -41,7 +41,7 @@ Note:
 
 | Part Description | Quantity |  Part Ref | Notes |
 | ---------------- | -------- | --------- | ----- |
-| Kemet SBC8-221-182 220uH Inductor | 1 | L1 | [CPC](https://cpc.farnell.com/kemet/sbc8-221-182/inductor-220uh-10-1-8a-radial/dp/SC20156) |
+| Kemet SBC8-221-182 220uH Inductor | 1 | L1 | [CPC](https://cpc.farnell.com/kemet/sbc8-221-182/inductor-220uh-10-1-8a-radial/dp/SC20156) Do not substitute! |
 
 ## Semiconductors
 

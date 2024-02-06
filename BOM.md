@@ -58,7 +58,7 @@ Note:
 | 74LS244 | 2 | U4,U5 | (3) |
 | 74LS245 | 2 | U3 | (3) |
 | 74LS374 | 2 | U6,U7 | (3) | 
-| EF68A21P | 2 | U1,U2 | (1) [ebay](https://www.ebay.co.uk/itm/266436720331) |
+| MC68A21 / EF68A21P | 2 | U1,U2 | (1) [ebay](https://www.ebay.co.uk/itm/266436720331) |
 | HM6264LP | 2 | U12,U13 | (2) |
 | MC34063AP | 1 | U16 | [CPC](https://cpc.farnell.com/stmicroelectronics/mc34063abn/ic-dc-dc-controller-34063-dip8/dp/SC10347) |
 | LM317T | 2 | U19,U20 | [CPC](https://cpc.farnell.com/stmicroelectronics/lm317t/v-reg-adj-1-2-37v-to-220-3-317/dp/SC08260) |

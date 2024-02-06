@@ -36,7 +36,7 @@ Note:
 | 10u 35V Tantalum | 1 | C8 | [CPC](https://cpc.farnell.com/multicomp/mccb1v106m2dcb/capacitor-tant-10uf-35v/dp/CA05700) 5mm hole pitch |
 | 100u 50V Radial Electrolytic | 2 | C11,C14 | [CPC](https://cpc.farnell.com/panasonic/eeufm1h101/capacitor-radial-100uf-50v/dp/CA07423) 5mm hole pitch |
 | 100u 16V Radial Electrolytic | 1 | C9 | 2.5mm hole pitch|
-| 220u 16V Radial Electrolytic | 1 | C2 | 2.5mm hole pitch |
+| 220u 16V Radial Electrolytic | 1 | C2 | 5mm hole pitch |
 
 
 ## Inductors

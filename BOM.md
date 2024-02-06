@@ -115,4 +115,4 @@ Notes:
 | M3 x 6mm machine screw | 4 | | |
 
 Note:
-   1. Power requirements are 9V 2A DC tip positive
+   1. Power requirements are 9V 2A DC centre positive

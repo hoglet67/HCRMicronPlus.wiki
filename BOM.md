@@ -6,7 +6,7 @@ Most of the parts I needed to order came from CPC. For these parts I have provid
 
 | Part Description | Quantity |  Part Ref | Notes |
 | ---------------- | -------- | --------- | ----- |
-| 0R33 0.5W Carbon Film (Non Inductive) | 1 | R20 | [ebay](https://www.ebay.co.uk/itm/224352065235?var=523138444474) Non-inductive (e.g. carbon film) 10mm pitch |
+| 0R33 0.5W Carbon Film (Non Inductive) | 1 | R20 | [ebay](https://www.ebay.co.uk/itm/224352065235?var=523138444474) 10mm hole pitch |
 | 100R 0.25W Metal Film | 1 | R16 | |
 | 180R 0.25W Metal Film | 1 | R21 | |
 | 220R 0.25W Metal Film | 2 | R6,R13 | |
@@ -15,7 +15,7 @@ Most of the parts I needed to order came from CPC. For these parts I have provid
 |  1K0 0.25W Metal Film | 4 | R5,R8-9,R18 | |
 |  2K2 0.25W Metal Film | 5 | R1-3,R15,R23|  |
 |  3K3 0.25W Metal Film | 1 | R10 | |
-|  3K3 1W Metal Oxide| 2 | R4,R24 | [CPC](https://cpc.farnell.com/unbranded/mor01sj0332a10/resistor-1w-5-3k3/dp/RE04268) 12.5mm pitch |
+|  3K3 1W Metal Oxide| 2 | R4,R24 | [CPC](https://cpc.farnell.com/unbranded/mor01sj0332a10/resistor-1w-5-3k3/dp/RE04268) 12.5mm hole pitch |
 |  3K9 0.25W Metal Film | 1 | R12 | |
 |  18K 0.25W Metal Film | 1 | R11 | |
 |  47K 0.25W Metal Film | 1 | R22 | |
@@ -29,9 +29,9 @@ Note:
 
 | Part Description | Quantity |  Part Ref | Notes |
 | ---------------- | -------- | --------- | ----- |
-| 390p 50V Ceramic | 1 | C13 | [CPC](https://cpc.farnell.com/vishay/d391k20y5ph63j5r/capacitor-disc-100v-390pf/dp/CA07962) 5mm pitch |
-| 100n 50V Ceramic | 9 | C3-7,C10,C12,C15,C17 | 5mm pitch |
-| 330n 50V Ceramic | 1 | C1 | [CPC](https://cpc.farnell.com/multicomp/mc0805b334k500a5-08mm/cap-0-33-f-50v-10-x7r/dp/CA08725) 5mm pitch |
+| 390p 50V Ceramic | 1 | C13 | [CPC](https://cpc.farnell.com/vishay/d391k20y5ph63j5r/capacitor-disc-100v-390pf/dp/CA07962) 5mm hole pitch |
+| 100n 50V Ceramic | 9 | C3-7,C10,C12,C15,C17 | 5mm hole pitch |
+| 330n 50V Ceramic | 1 | C1 | [CPC](https://cpc.farnell.com/multicomp/mc0805b334k500a5-08mm/cap-0-33-f-50v-10-x7r/dp/CA08725) 5mm hole pitch |
 | 4u7 35V Tantalum | 1 | C16 | [CPC](https://cpc.farnell.com/multicomp/mccb1v475m2ccb/capacitor-tant-4-7uf-35v/dp/CA05699) |
 | 10u 35V Tantalum | 1 | C8 | [CPC](https://cpc.farnell.com/multicomp/mccb1v106m2dcb/capacitor-tant-10uf-35v/dp/CA05700) |
 | 100u 50V Radial Electrolytic | 3 | C9,C11,C14 | [CPC](https://cpc.farnell.com/panasonic/eeufm1h101/capacitor-radial-100uf-50v/dp/CA07423)|
@@ -50,7 +50,7 @@ Note:
 | 74LS00 | 1 | U10 | (3) |
 | 74LS02 | 1 | U14 | (3) |
 | 74LS04 | 1 | U8 | (3) |
-| 7406 | 1 | U11 | |
+| 7406 | 1 | U11 | (4) |
 | 74LS08 | 1 | U9 | (3) |
 | 74LS138 | 1 | U15 | (3) |
 | 74LS244 | 2 | U4,5 | (3) |
@@ -75,7 +75,8 @@ Notes:
    1. Any 6821 PIA rated 1MHz or faster should work, for example: MC6821P, MC68A21P, MC68B21P, EF6821P, EF68A21, EF68B21P.
    1. It should be possible to use a single 32Kx8 SRAM fitted in either U12 or U13, but this has not been tested.
    1. It should be possible to use 74HCT parts rather than 74LS parts, but this has not been tested.
-
+   1. The original used a 7406, I haven't tested an other varients here. It must have open-collector outputs rated for 30V.
+ 
 ## Sockets / Connectors
 
 | Part Description | Quantity |  Part Ref | Notes |
@@ -96,9 +97,17 @@ Notes:
    1. The ebay link is to a fake Textool socket, but the quality seams reasonable.
    2. If you are planning to install the board in an enclosure, then socketing the ZIF to raise it up is recommended. Unfortunately I haven't been able to locate a suitable socket that is affordable.
 
+## Cables
+| Part Description | Quantity |  Part Ref | Notes |
+| ---------------- | -------- | --------- | ----- |
+| 34-way F-F IDC Cable | 1 | | or parts to make one |
+
 ## Miscellaneous
 
 | Part Description | Quantity |  Part Ref | Notes |
 | ---------------- | -------- | --------- | ----- |
 | MT2-C93401 Relay |  3 |  RL1-3 | [CPC](https://cpc.farnell.com/te-connectivity/mt2-c93401/relay-pcb-dpco-5v-dc-hi-sens/dp/SW04930) |
 | PRO ELEC PELL0032 Power Supply (9V 3A) | 1 | | [CPC](https://cpc.farnell.com/pro-elec/pell0032/9v-3a-uk-plug-2-1mm/dp/PW04607) | 
+| M3 x 30mm PCB standoffs | 4 | | Heatsink protrudes by 25mm |
+| M3 x 6mm machine screw | 4 | | |
+
